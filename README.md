@@ -2,6 +2,10 @@
 
 그로우플로(GrowFlow)의 블로그 디자인 홍보·신청 사이트입니다. 정적 사이트(Vercel)로 배포하며, 신청서는 Supabase에 저장됩니다.
 
+- **라이브**: https://growflow-design.vercel.app
+- `main` 브랜치에 푸시하면 Vercel이 자동으로 다시 배포합니다.
+- 경로는 루트 기준 절대경로(`/assets/...`)입니다. 하위 경로에 호스팅하려면 경로를 조정해야 합니다.
+
 ## 페이지
 
 | 경로 | 파일 | 내용 |
@@ -30,6 +34,7 @@
 
 ## 배포
 
+- Vercel 프로젝트 `growflow-design` (GitHub `dodalog/growflow-design` 연동).
 - `vercel.json`: `cleanUrls: true`, `trailingSlash: false` — `/samples/a`, `/apply` 가 확장자 없이 열립니다.
 - 이미지: `assets/screens/`(포트폴리오), `assets/samples/{a,b,c}/`(타입별 실제 작업 시안).
 
