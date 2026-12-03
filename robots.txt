@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /apply
 
-Sitemap: https://growflow-design.vercel.app/sitemap.xml
+Sitemap: https://dodalog.github.io/growflow-design/sitemap.xml

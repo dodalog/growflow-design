@@ -106,4 +106,17 @@
   /* current year */
   var y = document.getElementById('year');
   if (y) y.textContent = String(new Date().getFullYear());
+
+  /* 같은 페이지 안의 #앵커는 새로고침 없이 부드럽게 이동 (<base> 영향 회피) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a) return;
+    var hash = a.getAttribute('href');
+    if (!hash || hash.length < 2) return;
+    var target = document.querySelector(hash);
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (history.replaceState) history.replaceState(null, '', hash);
+  });
 })();
